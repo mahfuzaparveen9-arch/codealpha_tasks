@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>✨ Creative Image Gallery</h1>
+
+<div class="filters">
+    <button class="active" onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+</div>
+
+<div class="gallery" id="gallery">
+    <div class="gallery-item nature"><img src="https://picsum.photos/id/1018/600/400"></div>
+    <div class="gallery-item city"><img src="https://picsum.photos/id/1015/600/400"></div>
+    <div class="gallery-item animals"><img src="https://picsum.photos/id/1025/600/400"></div>
+    <div class="gallery-item nature"><img src="https://picsum.photos/id/1040/600/400"></div>
+    <div class="gallery-item city"><img src="https://picsum.photos/id/1031/600/400"></div>
+    <div class="gallery-item animals"><img src="https://picsum.photos/id/237/600/400"></div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+    <img id="lightbox-img">
+    <div class="controls">
+        <button class="prev" onclick="changeImage(-1)">Prev</button>
+        <button class="next" onclick="changeImage(1)">Next</button>
+        <button class="close" onclick="closeLightbox()">Close</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
